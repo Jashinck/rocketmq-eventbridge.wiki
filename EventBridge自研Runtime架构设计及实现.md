@@ -88,14 +88,14 @@ OffsetManager，为Transfer和Trigger提供事件记录流转中的不同场景�
 ![image](https://github.com/Jashinck/rocketmq-eventbridge/assets/18209554/4053f348-8dca-447d-9247-c76e5ac9e75a)
 
 ## 异常处理
-ErrorHandler，异常处理器的使用方和CirculatorContext循环器上下文一致，遍布于Listener、Transfer、Trigger三者之中，任何处理单元发生异常，都支持重新投递（默认170次）。在PushRetryStrategyEnum中提供了两种重试策略，重试策略是在RunnerConfig中指定的。异常处理器提供的handler方法，实现逻辑如下：
+ErrorHandler，异常处理器的使用方和CirculatorContext循环器上下文一致，遍布于Listener、Transfer、Trigger三者之中，任何处理单元发生异常，都支持重新投递（默认170次）。在PushRetryStrategyEnum中提供了两种重试策略，默认策略是重试三次，另一种策略支持重试176次。重试策略是在RunnerConfig中指定的。异常处理器提供的handler方法，实现逻辑如下：
 ![image](https://github.com/Jashinck/rocketmq-eventbridge/assets/18209554/eee6a767-c155-4d3f-b473-fd54f82bd34e)
 
 # 关键指标
 ## 链路吞吐量
-1. 样本时间: 259s
-2. 峰值tps：15800
-3. 平均tps：8816
+1. 样本时间: 63s
+2. 峰值tps：6100
+3. 平均tps：4474
 ## 机器指标
 1. OS：MacOS
 2. CPU: Intel Core i5 2GHz， 4核
