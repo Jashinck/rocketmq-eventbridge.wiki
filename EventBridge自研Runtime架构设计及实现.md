@@ -78,7 +78,7 @@ Trigger也是个独立线程，用来指定事件匹配到的SinkTask，然后�
 
 ## 循环器上下文
 CirculatorContext，做为Runtime核心三个组件的上下文协调器，存储着Listener、Transfer、Trigger三者的关键元数据。比如，和RunnerConfig相关的TransformEngine, SinkTask，以及不同时期的事件记录阻塞队列。核心元数据如下图所示：
-![image](https://github.com/Jashinck/rocketmq-eventbridge/assets/18209554/dc181ecd-a066-4c1d-88e2-3c9b58c68306)
+![image](https://github.com/Jashinck/rocketmq-eventbridge/assets/18209554/c5699e78-42e0-42b5-bb9e-869c9485a9b3)
 
 而对于上述元数据，在RunnerConfig信息变更后的数据管理，则由核心方法refreshRunnerContext负责调度整合，核心逻辑如下图所示：
 ![image](https://github.com/Jashinck/rocketmq-eventbridge/assets/18209554/976f2d20-7c2f-463c-bed5-c625dd04d20d)
